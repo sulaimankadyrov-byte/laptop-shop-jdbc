@@ -15,7 +15,9 @@ at International Ala-Too University.
 The project represents a laptop inventory management system
 
 using Java, JDBC, and H2 Database.
+## Project Demonstration
 
+![Application Screenshot](demo.png)
 
 
 \## Technologies
