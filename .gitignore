@@ -1,0 +1,9 @@
+.idea/
+out/
+db/
+*.iml
+*.class
+*.mv.db
+*.trace.db
+.env
+.env.*
